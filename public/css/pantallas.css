@@ -1,0 +1,888 @@
+/* El fondo del bosque ahora está en el body (base.css),
+   así lo comparten todas las pantallas */
+.pantalla-inicio {
+    position: relative;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.logo {
+    font-size: clamp(4rem, 12vw, 6rem);
+    font-weight: 700;
+    color: var(--color-boton-claro);
+    letter-spacing: 5px;
+    margin-bottom: 10px;
+    text-shadow:
+        0 0 5px var(--color-luz),
+        0 0 15px var(--color-boton),
+        0 0 30px rgba(255, 201, 77, 0.8);
+}
+
+.subtitulo {
+    color: var(--color-texto);
+    font-size: 1.2rem;
+    margin-bottom: 35px;
+}
+
+.form-inicio {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    max-width: 350px;
+}
+
+.form-inicio label {
+    color: var(--color-texto);
+    font-weight: 700;
+}
+
+.campo-nombre {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    padding: 0 18px;
+    border-radius: 30px;
+    border: 2px solid var(--color-borde-panel);
+    background-color: var(--color-campo);
+}
+
+.icono-usuario {
+    width: 22px;
+    height: 22px;
+    margin-right: 12px;
+    object-fit: contain;
+}
+.icono-sonido {
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+}
+.campo-nombre input {
+    flex: 1;
+    min-width: 0;
+    padding: 14px 0;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: var(--color-texto);
+    font-family: var(--fuente-texto);
+    font-size: 1rem;
+}
+
+.campo-nombre input::placeholder {
+    color: var(--color-texto-suave);
+}
+
+.campo-nombre:focus-within {
+    border-color: var(--color-boton);
+    outline: 3px solid var(--color-luz-especial);
+    outline-offset: 3px;
+}
+
+.botones-inicio {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+    margin-top: 15px;
+}
+
+.mensaje-error {
+    color: var(--color-error);
+    font-size: 0.9rem;
+    min-height: 20px;
+}
+
+.barra-superior {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    z-index: 5;
+    display: flex;
+    gap: 10px;
+}
+
+/* Botón ES / EN (idioma.js) */
+.btn-idioma {
+    color: var(--color-boton);
+    font-family: var(--fuente-texto);
+    font-size: 0.95rem;
+    font-weight: 800;
+    letter-spacing: 0.05em;
+}
+
+.btn-icono {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    border: 2px solid var(--color-boton);
+    background-color: var(--color-panel);
+    cursor: pointer;
+    font-size: 1.2rem;
+}
+
+.btn-icono:hover {
+    background-color: rgba(245, 240, 225, 0.12);
+}
+
+.btn-icono:focus-visible {
+    outline: 3px solid var(--color-luz-especial);
+    outline-offset: 4px;
+}
+
+/* =========================================
+   PANTALLA 2: crear o unirse a una partida
+   (las tarjetas están en componentes.css)
+   ========================================= */
+
+.pantalla-opciones {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+/* Título con el mismo brillo dorado que el logo, más discreto */
+.pantalla-opciones h1 {
+    margin: 0 0 8px;
+    font-size: clamp(2rem, 6vw, 2.8rem);
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: var(--color-boton-claro);
+    text-shadow:
+        0 0 8px rgba(255, 216, 107, 0.5),
+        0 0 22px rgba(255, 201, 77, 0.35);
+}
+
+.pantalla-opciones .subtitulo {
+    margin: 0 0 40px;
+    color: var(--color-texto-suave);
+}
+
+/* Entrada suave al mostrar la pantalla */
+.pantalla-opciones h1 {
+    animation: aparecer-suave 0.6s ease-out both;
+}
+
+.pantalla-opciones .subtitulo {
+    animation: aparecer-suave 0.6s ease-out 0.1s both;
+}
+
+.pantalla-opciones .contenedor-tarjetas {
+    animation: aparecer-suave 0.6s ease-out 0.2s both;
+}
+
+#btnVolver {
+    animation: aparecer-suave 0.6s ease-out 0.3s both;
+}
+
+@keyframes aparecer-suave {
+    from {
+        opacity: 0;
+        transform: translateY(14px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 600px) {
+    .pantalla-opciones {
+        padding: 30px 16px;
+    }
+
+    .pantalla-opciones .subtitulo {
+        margin-bottom: 24px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .pantalla-opciones h1,
+    .pantalla-opciones .subtitulo,
+    .pantalla-opciones .contenedor-tarjetas,
+    #btnVolver {
+        animation: none;
+    }
+}
+
+/* El título recibe el foco al cambiar de pantalla, sin mostrar contorno */
+.pantalla h1[tabindex="-1"]:focus {
+    outline: none;
+}
+
+.pie {
+    text-align: center;
+    color: var(--color-texto-suave);
+    font-size: 0.9rem;
+    padding: 15px;
+}
+
+@media (max-width: 600px) {
+    .logo {
+        font-size: 3.5rem;
+    }
+
+    .subtitulo {
+        font-size: 1rem;
+    }
+
+    .form-inicio {
+        max-width: 320px;
+    }
+}
+
+/* =========================================
+   PANTALLA 3: LOBBY (sala de espera)
+   ========================================= */
+
+.pantalla-lobby {
+    width: 100%;
+    max-width: 880px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 28px;
+    padding: 32px 20px;
+    text-align: center;
+}
+
+/* ----- Parte superior ----- */
+
+.lobby-cabecera {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+}
+
+/* Logo pequeño: reutiliza el color y el brillo de .logo */
+.logo-lobby {
+    margin: 0;
+    font-family: var(--fuente-titulo);
+    font-size: 2.2rem;
+    letter-spacing: 4px;
+}
+
+.pantalla-lobby h1 {
+    margin: 0;
+    font-size: clamp(1.8rem, 5vw, 2.4rem);
+    color: var(--color-texto);
+}
+
+.pantalla-lobby .subtitulo {
+    margin: 0;
+    font-size: 1.05rem;
+    color: var(--color-texto-suave);
+}
+
+/* ----- Parte central: dos paneles ----- */
+
+.lobby-paneles {
+    display: grid;
+    grid-template-columns: 1fr 1.4fr;
+    gap: 24px;
+    width: 100%;
+    align-items: stretch;
+}
+
+/* Mismo aspecto que las tarjetas de la pantalla 2 */
+.panel-lobby {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding: 26px 24px;
+    background-color: rgba(15, 22, 48, 0.72);
+    border: 1px solid rgba(255, 201, 77, 0.28);
+    border-radius: 20px;
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+}
+
+.panel-lobby h2 {
+    margin: 0;
+    font-size: 1.25rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+    color: var(--color-boton-claro);
+}
+
+/* Panel del código */
+.panel-codigo {
+    align-items: center;
+    justify-content: center;
+}
+
+.codigo-sala-valor {
+    display: block;
+    padding: 14px 24px 14px 34px;
+    font-family: var(--fuente-texto);
+    font-size: 2.6rem;
+    font-weight: 700;
+    letter-spacing: 10px;
+    color: var(--color-boton-claro);
+    background-color: var(--color-campo);
+    border: 1px dashed rgba(255, 201, 77, 0.4);
+    border-radius: 14px;
+}
+
+.texto-ayuda {
+    margin: 0;
+    font-size: 0.9rem;
+    line-height: 1.5;
+    color: var(--color-texto-suave);
+}
+
+/* Panel de jugadores */
+.panel-jugadores {
+    text-align: left;
+}
+
+.lista-jugadores {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.hueco-jugador {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    min-height: 48px;
+    padding: 10px 16px;
+    border: 1px solid var(--color-borde-panel);
+    border-radius: 12px;
+    background-color: rgba(11, 16, 38, 0.55);
+}
+
+.hueco-jugador.ocupado {
+    border-color: rgba(255, 201, 77, 0.35);
+    color: var(--color-texto);
+    font-weight: 700;
+}
+
+.hueco-jugador.libre {
+    border-style: dashed;
+    color: var(--color-texto-suave);
+    font-style: italic;
+}
+
+.etiqueta-anfitrion {
+    flex-shrink: 0;
+    padding: 3px 10px;
+    border-radius: var(--radio-boton);
+    background-color: rgba(255, 201, 77, 0.15);
+    border: 1px solid rgba(255, 201, 77, 0.4);
+    color: var(--color-boton);
+    font-size: 0.8rem;
+    font-weight: 700;
+    font-style: normal;
+}
+
+/* Botones pequeños dentro de un hueco: «+ Añadir bot» y «Quitar» */
+.btn-hueco {
+    flex-shrink: 0;
+    margin-left: auto;
+    padding: 4px 12px;
+    border-radius: var(--radio-boton);
+    background-color: rgba(255, 201, 77, 0.12);
+    border: 1px solid rgba(255, 201, 77, 0.5);
+    color: var(--color-boton);
+    font-family: var(--fuente-texto);
+    font-size: 0.85rem;
+    font-weight: 700;
+    font-style: normal;
+    cursor: pointer;
+}
+
+.btn-hueco:hover {
+    background-color: rgba(255, 201, 77, 0.25);
+}
+
+.btn-hueco:focus-visible {
+    outline: 3px solid var(--color-luz-especial);
+    outline-offset: 2px;
+}
+
+/* ----- Parte inferior ----- */
+
+.lobby-pie {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+}
+
+.mensaje-info {
+    margin: 0;
+    min-height: 20px;
+    font-size: 0.95rem;
+    color: var(--color-texto-suave);
+}
+
+.botones-lobby {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.botones-lobby .btn {
+    min-width: 180px;
+}
+
+/* ----- Móviles ----- */
+
+/* Tablets estrechas y móviles: paneles uno debajo del otro */
+@media (max-width: 760px) {
+    .pantalla-lobby {
+        gap: 22px;
+        padding: 24px 16px;
+    }
+
+    .lobby-paneles {
+        grid-template-columns: 1fr;
+    }
+
+    .codigo-sala-valor {
+        font-size: 2.2rem;
+    }
+}
+
+/* Móviles pequeños: botones a todo el ancho, «Iniciar partida» arriba */
+@media (max-width: 420px) {
+    .botones-lobby {
+        flex-direction: column-reverse;
+        width: 100%;
+    }
+
+    .botones-lobby .btn {
+        width: 100%;
+    }
+}
+/* =========================================
+   BUSCANDO PARTIDA («Jugar ahora»)
+   ========================================= */
+.pantalla-buscando {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+    width: 100%;
+    max-width: 480px;
+    padding: 40px 32px;
+    text-align: center;
+    background-color: rgba(15, 22, 48, 0.72);
+    border: 1px solid rgba(255, 201, 77, 0.28);
+    border-radius: 20px;
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+}
+
+.pantalla-buscando h1 {
+    margin: 0;
+    color: var(--color-boton-claro);
+    text-shadow: 0 0 18px rgba(255, 201, 77, 0.45);
+}
+
+/* Luciérnaga que "late" mientras espera */
+.buscando-luz {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 96px;
+    height: 96px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(255, 216, 107, 0.35), rgba(255, 216, 107, 0) 70%);
+    animation: latido-luz 1.8s ease-in-out infinite;
+}
+
+.buscando-luz img {
+    width: 56px;
+    height: 56px;
+}
+
+@keyframes latido-luz {
+    0%, 100% { transform: scale(0.9); opacity: 0.7; }
+    50%      { transform: scale(1.08); opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .buscando-luz {
+        animation: none;
+    }
+}
+
+/* =========================================
+   PANTALLA «CÓMO SE JUEGA»
+   ========================================= */
+
+.pantalla-ayuda {
+    position: relative;
+    width: 100%;
+    max-width: 1180px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px 24px 40px;
+}
+
+/* ----- Lucecitas del fondo ----- */
+.luces-ambiente {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+}
+
+.luces-ambiente span {
+    position: absolute;
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background-color: var(--color-luz);
+    box-shadow: 0 0 8px 2px rgba(255, 216, 107, 0.5);
+    opacity: 0.2;
+    animation: parpadeo-luz 4s ease-in-out infinite;
+}
+
+.luces-ambiente span:nth-child(1) { top: 12%; left: 6%;  animation-delay: 0s; }
+.luces-ambiente span:nth-child(2) { top: 38%; left: 2%;  animation-delay: 1.2s; }
+.luces-ambiente span:nth-child(3) { top: 70%; left: 9%;  animation-delay: 2.4s; }
+.luces-ambiente span:nth-child(4) { top: 18%; right: 5%; animation-delay: 0.6s; }
+.luces-ambiente span:nth-child(5) { top: 55%; right: 2%; animation-delay: 1.8s; }
+.luces-ambiente span:nth-child(6) { top: 85%; right: 8%; animation-delay: 3s; }
+
+@keyframes parpadeo-luz {
+    0%, 100% { opacity: 0.15; }
+    50%      { opacity: 0.8; }
+}
+
+/* El contenido va por encima de las lucecitas */
+.ayuda-cabecera,
+.ayuda-contenido,
+.btn-volver-ayuda {
+    position: relative;
+    z-index: 1;
+}
+
+/* ----- Parte superior ----- */
+.ayuda-cabecera {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.logo-ayuda {
+    margin: 0;
+    font-size: clamp(2.4rem, 6vw, 3.4rem);
+}
+
+.ayuda-titulo {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-top: 4px;
+}
+
+.ayuda-titulo h1 {
+    margin: 0;
+    font-size: clamp(1.5rem, 3.5vw, 2.2rem);
+    font-weight: 600;
+    letter-spacing: 1px;
+    color: var(--color-texto);
+}
+
+.hoja {
+    width: 60px;
+    height: auto;
+}
+
+/* La hoja derecha es la misma imagen, girada como en un espejo */
+.hoja-derecha {
+    transform: scaleX(-1);
+}
+
+/* ----- Parte central: dos zonas ----- */
+.ayuda-contenido {
+    display: grid;
+    grid-template-columns: minmax(260px, 0.85fr) 1.3fr;
+    align-items: center;
+    gap: 36px;
+    width: 100%;
+    margin: 28px 0 34px;
+}
+
+/* La ilustración se difumina por los bordes para fundirse con el fondo */
+.ayuda-ilustracion img {
+    display: block;
+    width: 100%;
+    height: auto;
+    -webkit-mask-image: radial-gradient(ellipse 72% 72% at 50% 52%, #000 60%, transparent 100%);
+    mask-image: radial-gradient(ellipse 72% 72% at 50% 52%, #000 60%, transparent 100%);
+}
+
+/* ----- Los 6 pasos ----- */
+.pasos {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+/* Línea luminosa que une los números */
+.pasos::before {
+    content: "";
+    position: absolute;
+    top: 28px;
+    bottom: 28px;
+    left: 21px;
+    width: 2px;
+    background: linear-gradient(
+        to bottom,
+        rgba(255, 216, 107, 0),
+        rgba(255, 216, 107, 0.7) 12%,
+        rgba(255, 216, 107, 0.7) 88%,
+        rgba(255, 216, 107, 0)
+    );
+    box-shadow: 0 0 6px rgba(255, 216, 107, 0.4);
+}
+
+.paso {
+    display: grid;
+    grid-template-columns: 44px 1fr;
+    align-items: center;
+    gap: 14px;
+}
+
+/* Número dentro de un círculo, encima de la línea */
+.paso-numero {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background-color: var(--color-noche);
+    border: 2px solid var(--color-boton);
+    color: var(--color-boton-claro);
+    font-family: var(--fuente-titulo);
+    font-size: 1.1rem;
+    font-weight: 700;
+}
+
+/* Tarjeta oscura de cada paso */
+.paso-tarjeta {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 14px 18px;
+    background-color: rgba(15, 22, 48, 0.72);
+    border: 1px solid rgba(255, 201, 77, 0.28);
+    border-radius: var(--radio-panel);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    transition: border-color 0.3s ease;
+}
+
+.paso-tarjeta:hover {
+    border-color: rgba(255, 201, 77, 0.55);
+}
+
+.paso-icono {
+    flex-shrink: 0;
+    width: 56px;
+    height: 56px;
+}
+
+.paso-texto {
+    flex: 1;
+    text-align: left;
+}
+
+.paso-texto h2 {
+    margin: 0 0 4px;
+    font-size: 1.05rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    color: var(--color-boton-claro);
+}
+
+.paso-texto p {
+    margin: 0;
+    color: var(--color-texto-suave);
+    font-size: 0.95rem;
+    line-height: 1.45;
+}
+
+/* Imagen pequeña a la derecha (solo en algunos pasos) */
+.paso-deco {
+    flex-shrink: 0;
+    width: 40px;
+    height: 40px;
+    opacity: 0.85;
+}
+
+/* ----- Botón Volver ----- */
+.btn-volver-ayuda {
+    min-width: 220px;
+    padding: 14px 40px;
+    border-color: var(--color-boton);
+    background-color: rgba(11, 16, 38, 0.45);
+}
+
+.btn-volver-ayuda:hover {
+    background-color: rgba(255, 201, 77, 0.12);
+}
+
+.btn-volver-ayuda img {
+    width: 20px;
+    height: 20px;
+}
+
+/* ----- Tablets: la cueva arriba, más pequeña ----- */
+@media (max-width: 900px) {
+    .ayuda-contenido {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        margin-top: 16px;
+    }
+
+    .ayuda-ilustracion {
+        width: 100%;
+        max-width: 280px;
+        margin: 0 auto;
+    }
+}
+
+/* ----- Móviles: todo más compacto ----- */
+@media (max-width: 520px) {
+    .pantalla-ayuda {
+        padding: 24px 14px 32px;
+    }
+
+    .hoja {
+        width: 38px;
+    }
+
+    .ayuda-ilustracion {
+        max-width: 200px;
+    }
+
+    .paso {
+        grid-template-columns: 34px 1fr;
+        gap: 10px;
+    }
+
+    .paso-numero {
+        width: 34px;
+        height: 34px;
+        font-size: 0.95rem;
+    }
+
+    .pasos::before {
+        left: 16px;
+    }
+
+    .paso-tarjeta {
+        gap: 12px;
+        padding: 12px 14px;
+    }
+
+    .paso-icono {
+        width: 44px;
+        height: 44px;
+    }
+
+    .paso-deco {
+        display: none; /* en pantallas pequeñas sobra */
+    }
+
+    .btn-volver-ayuda {
+        width: 100%;
+        max-width: 320px;
+    }
+}
+
+/* Accesibilidad: sin animaciones si el usuario lo prefiere */
+@media (prefers-reduced-motion: reduce) {
+    .luces-ambiente span {
+        animation: none;
+        opacity: 0.5;
+    }
+
+    .paso-tarjeta {
+        transition: none;
+    }
+}
+
+
+/* ----- Nivel de los bots (pantalla de opciones) ----- */
+.nivel-bots {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 18px auto 4px;
+    padding: 0;
+    border: none;
+}
+
+.nivel-bots legend {
+    float: left;
+    margin-right: 6px;
+    color: var(--color-boton);
+    font-weight: 700;
+}
+
+.nivel-bots label {
+    cursor: pointer;
+}
+
+.nivel-bots input {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.nivel-bots span {
+    display: inline-block;
+    padding: 6px 14px;
+    border: 2px solid var(--color-boton);
+    border-radius: 999px;
+    background-color: var(--color-panel);
+    color: var(--color-texto, #F5F0E1);
+    font-weight: 700;
+    font-size: 0.95rem;
+}
+
+.nivel-bots input:checked + span {
+    background-color: var(--color-boton);
+    color: #1B1A2E;
+}
+
+.nivel-bots input:focus-visible + span {
+    outline: 3px solid var(--color-luz-especial);
+    outline-offset: 3px;
+}

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <!-- Cristal especial con brillo (paso 3) -->
+  <circle cx="30" cy="34" r="20" fill="#C9A7FF" opacity="0.18"/>
+  <path d="M30 10 L44 28 L30 56 L16 28 Z" fill="#B48CFF"/>
+  <path d="M30 10 L37 28 L30 56 Z" fill="#8E63E6"/>
+  <path d="M16 28 L44 28 L30 10 Z" fill="#D9C4FF" opacity="0.9"/>
+  <path d="M30 10 L24 28 L30 56" fill="none" stroke="#F3EAFF" stroke-width="1.2" opacity="0.7"/>
+  <path d="M52 9 Q52 15 58 15 Q52 15 52 21 Q52 15 46 15 Q52 15 52 9 Z" fill="#FFE58A"/>
+  <path d="M10 42 Q10 46 14 46 Q10 46 10 50 Q10 46 6 46 Q10 46 10 42 Z" fill="#BFE9FF"/>
+</svg>

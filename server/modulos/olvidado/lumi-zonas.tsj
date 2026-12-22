@@ -1,0 +1,87 @@
+{
+ "type": "tileset",
+ "version": "1.10",
+ "tiledversion": "1.10.2",
+ "name": "lumi-zonas",
+ "tilewidth": 32,
+ "tileheight": 32,
+ "tilecount": 7,
+ "columns": 7,
+ "image": "lumi-zonas.png",
+ "imagewidth": 224,
+ "imageheight": 32,
+ "margin": 0,
+ "spacing": 0,
+ "tiles": [
+  {
+   "id": 0,
+   "properties": [
+    {
+     "name": "tipo",
+     "type": "string",
+     "value": "suelo de la zona"
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "properties": [
+    {
+     "name": "tipo",
+     "type": "string",
+     "value": "tierra"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "properties": [
+    {
+     "name": "tipo",
+     "type": "string",
+     "value": "hierba"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "properties": [
+    {
+     "name": "tipo",
+     "type": "string",
+     "value": "adoquín"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "properties": [
+    {
+     "name": "tipo",
+     "type": "string",
+     "value": "losa"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "properties": [
+    {
+     "name": "tipo",
+     "type": "string",
+     "value": "agua"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "properties": [
+    {
+     "name": "tipo",
+     "type": "string",
+     "value": "pared"
+    }
+   ]
+  }
+ ]
+}

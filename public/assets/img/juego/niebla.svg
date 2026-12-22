@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="120" viewBox="0 0 200 120" preserveAspectRatio="none">
+  <!-- Banco de niebla. Se estira al tamaño de cada zona del mapa -->
+  <defs>
+    <radialGradient id="nube">
+      <stop offset="0%" stop-color="#A7A3BF" stop-opacity="0.38"/>
+      <stop offset="60%" stop-color="#8E8AA8" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#8E8AA8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="100" cy="60" rx="100" ry="60" fill="url(#nube)"/>
+  <ellipse cx="65" cy="50" rx="60" ry="40" fill="url(#nube)"/>
+  <ellipse cx="135" cy="70" rx="60" ry="40" fill="url(#nube)"/>
+</svg>

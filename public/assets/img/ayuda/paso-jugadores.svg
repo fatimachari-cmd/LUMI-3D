@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <!-- Tres luciérnagas con los colores de los jugadores (paso 4) -->
+  <g transform="translate(14 42)">
+    <circle r="11" fill="#4FD1C5" opacity="0.22"/>
+    <ellipse cx="-4" cy="-4" rx="5" ry="3" fill="#F5F0E1" opacity="0.45" transform="rotate(-30 -4 -4)"/>
+    <ellipse cx="4" cy="-4" rx="5" ry="3" fill="#F5F0E1" opacity="0.45" transform="rotate(30 4 -4)"/>
+    <ellipse cy="-2" rx="3" ry="4.5" fill="#2B2F45"/>
+    <circle cy="4" r="3.5" fill="#4FD1C5"/>
+  </g>
+  <g transform="translate(32 24)">
+    <circle r="11" fill="#F78FB3" opacity="0.22"/>
+    <ellipse cx="-4" cy="-4" rx="5" ry="3" fill="#F5F0E1" opacity="0.45" transform="rotate(-30 -4 -4)"/>
+    <ellipse cx="4" cy="-4" rx="5" ry="3" fill="#F5F0E1" opacity="0.45" transform="rotate(30 4 -4)"/>
+    <ellipse cy="-2" rx="3" ry="4.5" fill="#2B2F45"/>
+    <circle cy="4" r="3.5" fill="#F78FB3"/>
+  </g>
+  <g transform="translate(50 42)">
+    <circle r="11" fill="#A78BFA" opacity="0.22"/>
+    <ellipse cx="-4" cy="-4" rx="5" ry="3" fill="#F5F0E1" opacity="0.45" transform="rotate(-30 -4 -4)"/>
+    <ellipse cx="4" cy="-4" rx="5" ry="3" fill="#F5F0E1" opacity="0.45" transform="rotate(30 4 -4)"/>
+    <ellipse cy="-2" rx="3" ry="4.5" fill="#2B2F45"/>
+    <circle cy="4" r="3.5" fill="#A78BFA"/>
+  </g>
+</svg>

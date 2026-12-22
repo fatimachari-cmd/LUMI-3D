@@ -1,0 +1,1502 @@
+{
+ "type": "map",
+ "version": "1.10",
+ "tiledversion": "1.10.2",
+ "orientation": "orthogonal",
+ "renderorder": "right-down",
+ "width": 16,
+ "height": 10,
+ "tilewidth": 32,
+ "tileheight": 32,
+ "infinite": false,
+ "nextlayerid": 6,
+ "nextobjectid": 39,
+ "properties": [
+  {
+   "name": "zona",
+   "type": "string",
+   "value": "jardin"
+  }
+ ],
+ "tilesets": [
+  {
+   "firstgid": 1,
+   "source": "lumi-zonas.tsj"
+  }
+ ],
+ "layers": [
+  {
+   "id": 1,
+   "name": "suelo",
+   "type": "tilelayer",
+   "width": 16,
+   "height": 10,
+   "x": 0,
+   "y": 0,
+   "opacity": 1,
+   "visible": true,
+   "data": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    4,
+    4,
+    4,
+    4,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    4,
+    4,
+    4,
+    4,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    4,
+    4,
+    4,
+    4,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    4,
+    4,
+    4,
+    4,
+    1,
+    1,
+    6,
+    6,
+    6,
+    6,
+    1,
+    1,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    1,
+    1,
+    6,
+    6,
+    6,
+    6,
+    1,
+    1,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    1,
+    1,
+    6,
+    6,
+    6,
+    6,
+    1,
+    1,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    1,
+    1,
+    6,
+    6,
+    6,
+    6,
+    1,
+    1,
+    4,
+    4,
+    4,
+    4,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    4,
+    4,
+    4,
+    4,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    4,
+    4,
+    4,
+    4,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    4,
+    4,
+    4,
+    4,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "id": 2,
+   "name": "muros",
+   "type": "tilelayer",
+   "width": 16,
+   "height": 10,
+   "x": 0,
+   "y": 0,
+   "opacity": 1,
+   "visible": true,
+   "data": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    0,
+    0,
+    0,
+    0,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    7,
+    7,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    7,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    7,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    7,
+    7,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    0,
+    0,
+    0,
+    0,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7
+   ]
+  },
+  {
+   "id": 3,
+   "name": "decoracion",
+   "type": "objectgroup",
+   "x": 0,
+   "y": 0,
+   "opacity": 1,
+   "visible": true,
+   "draworder": "topdown",
+   "objects": [
+    {
+     "id": 2,
+     "name": "banco",
+     "type": "solido",
+     "x": 80,
+     "y": 64,
+     "width": 0,
+     "height": 0,
+     "point": true,
+     "rotation": 0,
+     "visible": true,
+     "properties": [
+      {
+       "name": "volt",
+       "type": "bool",
+       "value": false
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "name": "arbol",
+     "type": "solido",
+     "x": 464,
+     "y": 64,
+     "width": 0,
+     "height": 0,
+     "point": true,
+     "rotation": 0,
+     "visible": true,
+     "properties": [
+      {
+       "name": "hoja",
+       "type": "string",
+       "value": "claro"
+      },
+      {
+       "name": "tipo",
+       "type": "string",
+       "value": "med"
+      },
+      {
+       "name": "esc",
+       "type": "float",
+       "value": 0.8
+      },
+      {
+       "name": "volt",
+       "type": "bool",
+       "value": false
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "name": "arbol",
+     "type": "solido",
+     "x": 112,
+     "y": 96,
+     "width": 0,
+     "height": 0,
+     "point": true,
+     "rotation": 0,
+     "visible": true,
+     "properties": [
+      {
+       "name": "hoja",
+       "type": "string",
+       "value": "claro"
+      },
+      {
+       "name": "tipo",
+       "type": "string",
+       "value": "med"
+      },
+      {
+       "name": "esc",
+       "type": "float",
+       "value": 0.8
+      },
+      {
+       "name": "volt",
+       "type": "bool",
+       "value": false
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "name": "estatuaMusgo",
+     "type": "solido",
+     "x": 256,
+     "y": 192,
+     "width": 0,
+     "height": 0,
+     "point": true,
+     "rotation": 0,
+     "visible": true,
+     "properties": [
+      {
+       "name": "volt",
+       "type": "bool",
+       "value": false
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "name": "arbusto4",
+     "type": "solido",
+     "x": 64,
+     "y": 288,
+     "width": 0,
+     "height": 0,
+     "point": true,
+     "rotation": 0,
+     "visible": true,
+     "properties": [
+      {
+       "name": "volt",
+       "type": "bool",
+       "value": true
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "name": "banco",
+     "type": "solido",
+     "x": 432,
+     "y": 288,
+     "width": 0,
+     "height": 0,
+     "point": true,
+     "rotation": 0,
+     "visible": true,
+     "properties": [
+      {
+       "name": "volt",
+       "type": "bool",
+       "value": true
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "name": "arbol",
+     "type": "arbol",
+     "x": 402,
+     "y": 30,
+     "width": 0,
+     "height": 0,
+     "point": true,
+     "rotation": 0,
+     "visible": true,
+     "properties": [
+      {
+       "name": "hoja",
+       "type": "string",
+       "value": "claro"
+      },
+      {
+       "name": "tipo",
+       "type": "string",
+       "value": "med"
+      },
+      {
+       "name": "esc",
+       "type": "float",
+       "value": 0.69
+      },
+      {
+       "name": "volt",
+       "type": "bool",
+       "value": false
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "name": "arbol",
+     "type": "arbol",
+     "x": 13,
+     "y": 94,
+     "width": 0,
+     "height": 0,
+     "point": true,
+     "rotation": 0,
+     "visible": true,
+     "properties": [
+      {
+       "name": "hoja",
+       "type": "string",
+       "value": "claro"
+      },
+      {
+       "name": "tipo",
+       "type": "string",
+       "value": "med"
+      },
+      {
+       "name": "esc",
+       "type": "float",
+       "value": 0.76
+      },
+      {
+       "name": "volt",
+       "type": "bool",
+       "value": true
+      }
+     ]
+    },
+    {
+     "id": 10,
+     "name": "arbol",
+     "type": "arbol",
+     "x": 172,
+     "y": 318,
+     "width": 0,
+     "height": 0,
+     "point": true,
+     "rotation": 0,
+     "visible": true,
+     "properties": [
+      {
+       "name": "hoja",
+       "type": "string",
+       "value": "claro"
+      },
+      {
+       "name": "tipo",
+       "type": "string",
+       "value": "med"
+      },
+      {
+       "name": "esc",
+       "type": "float",
+       "value": 0.68
+      },
+      {
+       "name": "volt",
+       "type": "bool",
+       "value": true
+      }
+     ]
+    },
+    {
+     "id": 11,
+     "name": "florRosa",
+     "type": "plano",
+     "x": 176,
+     "y": 281,
+     "width": 0,
+     "height": 0,
+     "point": true,
+     "rotation": 0,
+     "visible": true,
+     "properties": [
+      {
+       "name": "volt",
+       "type": "bool",
+       "value": false
+      },
+      {
+       "name": "alfa",
+       "type": "float",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "id": 12,
+     "name": "floresLila",
+     "type": "plano",
+     "x": 400,
+     "y": 83,
+     "width": 0,
+     "height": 0,
+     "point": true,
+     "rotation": 0,
+     "visible": true,
+     "properties": [
+      {
+       "name": "volt",
+       "type": "bool",
+       "value": true
+      },
+      {
+       "name": "alfa",
+       "type": "float",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "id": 13,
+     "name": "hierbaAlta",
+     "type": "plano",
+     "x": 376,
+     "y": 56,
+     "width": 0,
+     "height": 0,
+     "point": true,
+     "rotation": 0,
+     "visible": true,
+     "properties": [
+      {
+       "name": "volt",
+       "type": "bool",
+       "value": true
+      },
+      {
+       "name": "alfa",
+       "type": "float",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "id": 14,
+     "name": "hierbaAlta",
+     "type": "plano",
+     "x": 138,
+     "y": 251,
+     "width": 0,
+     "height": 0,
+     "point": true,
+     "rotation": 0,
+     "visible": true,
+     "properties": [
+      {
+       "name": "volt",
+       "type": "bool",
+       "value": true
+      },
+      {
+       "name": "alfa",
+       "type": "float",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "id": 15,
+     "name": "florRosa",
+     "type": "plano",
+     "x": 360,
+     "y": 181,
+     "width": 0,
+     "height": 0,
+     "point": true,
+     "rotation": 0,
+     "visible": true,
+     "properties": [
+      {
+       "name": "volt",
+       "type": "bool",
+       "value": true
+      },
+      {
+       "name": "alfa",
+       "type": "float",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "id": 16,
+     "name": "floresLila",
+     "type": "plano",
+     "x": 472,
+     "y": 83,
+     "width": 0,
+     "height": 0,
+     "point": true,
+     "rotation": 0,
+     "visible": true,
+     "properties": [
+      {
+       "name": "volt",
+       "type": "bool",
+       "value": false
+      },
+      {
+       "name": "alfa",
+       "type": "float",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "id": 17,
+     "name": "floresLila",
+     "type": "plano",
+     "x": 396,
+     "y": 249,
+     "width": 0,
+     "height": 0,
+     "point": true,
+     "rotation": 0,
+     "visible": true,
+     "properties": [
+      {
+       "name": "volt",
+       "type": "bool",
+       "value": true
+      },
+      {
+       "name": "alfa",
+       "type": "float",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "id": 18,
+     "name": "floresLila",
+     "type": "plano",
+     "x": 171,
+     "y": 212,
+     "width": 0,
+     "height": 0,
+     "point": true,
+     "rotation": 0,
+     "visible": true,
+     "properties": [
+      {
+       "name": "volt",
+       "type": "bool",
+       "value": false
+      },
+      {
+       "name": "alfa",
+       "type": "float",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "id": 19,
+     "name": "florPeq",
+     "type": "plano",
+     "x": 333,
+     "y": 118,
+     "width": 0,
+     "height": 0,
+     "point": true,
+     "rotation": 0,
+     "visible": true,
+     "properties": [
+      {
+       "name": "volt",
+       "type": "bool",
+       "value": false
+      },
+      {
+       "name": "alfa",
+       "type": "float",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "id": 20,
+     "name": "florPeq",
+     "type": "plano",
+     "x": 149,
+     "y": 214,
+     "width": 0,
+     "height": 0,
+     "point": true,
+     "rotation": 0,
+     "visible": true,
+     "properties": [
+      {
+       "name": "volt",
+       "type": "bool",
+       "value": true
+      },
+      {
+       "name": "alfa",
+       "type": "float",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "id": 21,
+     "name": "florPeq",
+     "type": "plano",
+     "x": 430,
+     "y": 249,
+     "width": 0,
+     "height": 0,
+     "point": true,
+     "rotation": 0,
+     "visible": true,
+     "properties": [
+      {
+       "name": "volt",
+       "type": "bool",
+       "value": false
+      },
+      {
+       "name": "alfa",
+       "type": "float",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "id": 22,
+     "name": "hierbaAlta",
+     "type": "plano",
+     "x": 373,
+     "y": 243,
+     "width": 0,
+     "height": 0,
+     "point": true,
+     "rotation": 0,
+     "visible": true,
+     "properties": [
+      {
+       "name": "volt",
+       "type": "bool",
+       "value": false
+      },
+      {
+       "name": "alfa",
+       "type": "float",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "id": 23,
+     "name": "hierbaAlta",
+     "type": "plano",
+     "x": 370,
+     "y": 114,
+     "width": 0,
+     "height": 0,
+     "point": true,
+     "rotation": 0,
+     "visible": true,
+     "properties": [
+      {
+       "name": "volt",
+       "type": "bool",
+       "value": false
+      },
+      {
+       "name": "alfa",
+       "type": "float",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "id": 24,
+     "name": "florRosa",
+     "type": "plano",
+     "x": 82,
+     "y": 88,
+     "width": 0,
+     "height": 0,
+     "point": true,
+     "rotation": 0,
+     "visible": true,
+     "properties": [
+      {
+       "name": "volt",
+       "type": "bool",
+       "value": true
+      },
+      {
+       "name": "alfa",
+       "type": "float",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "id": 25,
+     "name": "floresLila",
+     "type": "plano",
+     "x": 345,
+     "y": 154,
+     "width": 0,
+     "height": 0,
+     "point": true,
+     "rotation": 0,
+     "visible": true,
+     "properties": [
+      {
+       "name": "volt",
+       "type": "bool",
+       "value": false
+      },
+      {
+       "name": "alfa",
+       "type": "float",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "id": 26,
+     "name": "florPeq",
+     "type": "plano",
+     "x": 148,
+     "y": 183,
+     "width": 0,
+     "height": 0,
+     "point": true,
+     "rotation": 0,
+     "visible": true,
+     "properties": [
+      {
+       "name": "volt",
+       "type": "bool",
+       "value": true
+      },
+      {
+       "name": "alfa",
+       "type": "float",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "id": 27,
+     "name": "floresAzul",
+     "type": "plano",
+     "x": 149,
+     "y": 179,
+     "width": 0,
+     "height": 0,
+     "point": true,
+     "rotation": 0,
+     "visible": true,
+     "properties": [
+      {
+       "name": "volt",
+       "type": "bool",
+       "value": true
+      },
+      {
+       "name": "alfa",
+       "type": "float",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "id": 28,
+     "name": "florPeq",
+     "type": "plano",
+     "x": 169,
+     "y": 91,
+     "width": 0,
+     "height": 0,
+     "point": true,
+     "rotation": 0,
+     "visible": true,
+     "properties": [
+      {
+       "name": "volt",
+       "type": "bool",
+       "value": false
+      },
+      {
+       "name": "alfa",
+       "type": "float",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "id": 29,
+     "name": "florRosa",
+     "type": "plano",
+     "x": 147,
+     "y": 178,
+     "width": 0,
+     "height": 0,
+     "point": true,
+     "rotation": 0,
+     "visible": true,
+     "properties": [
+      {
+       "name": "volt",
+       "type": "bool",
+       "value": true
+      },
+      {
+       "name": "alfa",
+       "type": "float",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "id": 30,
+     "name": "hierbaAlta",
+     "type": "plano",
+     "x": 394,
+     "y": 88,
+     "width": 0,
+     "height": 0,
+     "point": true,
+     "rotation": 0,
+     "visible": true,
+     "properties": [
+      {
+       "name": "volt",
+       "type": "bool",
+       "value": true
+      },
+      {
+       "name": "alfa",
+       "type": "float",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "id": 31,
+     "name": "florRosa",
+     "type": "plano",
+     "x": 145,
+     "y": 246,
+     "width": 0,
+     "height": 0,
+     "point": true,
+     "rotation": 0,
+     "visible": true,
+     "properties": [
+      {
+       "name": "volt",
+       "type": "bool",
+       "value": true
+      },
+      {
+       "name": "alfa",
+       "type": "float",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "id": 32,
+     "name": "floresLila",
+     "type": "plano",
+     "x": 182,
+     "y": 123,
+     "width": 0,
+     "height": 0,
+     "point": true,
+     "rotation": 0,
+     "visible": true,
+     "properties": [
+      {
+       "name": "volt",
+       "type": "bool",
+       "value": false
+      },
+      {
+       "name": "alfa",
+       "type": "float",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "id": 33,
+     "name": "helecho6",
+     "type": "plano",
+     "x": 310,
+     "y": 284,
+     "width": 0,
+     "height": 0,
+     "point": true,
+     "rotation": 0,
+     "visible": true,
+     "properties": [
+      {
+       "name": "volt",
+       "type": "bool",
+       "value": true
+      },
+      {
+       "name": "alfa",
+       "type": "float",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "id": 34,
+     "name": "helecho6",
+     "type": "plano",
+     "x": 104,
+     "y": 182,
+     "width": 0,
+     "height": 0,
+     "point": true,
+     "rotation": 0,
+     "visible": true,
+     "properties": [
+      {
+       "name": "volt",
+       "type": "bool",
+       "value": true
+      },
+      {
+       "name": "alfa",
+       "type": "float",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "id": 35,
+     "name": "helecho6",
+     "type": "plano",
+     "x": 24,
+     "y": 119,
+     "width": 0,
+     "height": 0,
+     "point": true,
+     "rotation": 0,
+     "visible": true,
+     "properties": [
+      {
+       "name": "volt",
+       "type": "bool",
+       "value": true
+      },
+      {
+       "name": "alfa",
+       "type": "float",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "id": 36,
+     "name": "hierba1",
+     "type": "plano",
+     "x": 272,
+     "y": 56,
+     "width": 0,
+     "height": 0,
+     "point": true,
+     "rotation": 0,
+     "visible": true,
+     "properties": [
+      {
+       "name": "volt",
+       "type": "bool",
+       "value": false
+      },
+      {
+       "name": "alfa",
+       "type": "float",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "id": 37,
+     "name": "helecho6",
+     "type": "plano",
+     "x": 87,
+     "y": 220,
+     "width": 0,
+     "height": 0,
+     "point": true,
+     "rotation": 0,
+     "visible": true,
+     "properties": [
+      {
+       "name": "volt",
+       "type": "bool",
+       "value": false
+      },
+      {
+       "name": "alfa",
+       "type": "float",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "id": 38,
+     "name": "hierba1",
+     "type": "plano",
+     "x": 302,
+     "y": 18,
+     "width": 0,
+     "height": 0,
+     "point": true,
+     "rotation": 0,
+     "visible": true,
+     "properties": [
+      {
+       "name": "volt",
+       "type": "bool",
+       "value": true
+      },
+      {
+       "name": "alfa",
+       "type": "float",
+       "value": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "name": "colision",
+   "type": "tilelayer",
+   "width": 16,
+   "height": 10,
+   "x": 0,
+   "y": 0,
+   "opacity": 0.5,
+   "visible": false,
+   "data": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "id": 5,
+   "name": "puntos",
+   "type": "objectgroup",
+   "x": 0,
+   "y": 0,
+   "opacity": 1,
+   "visible": true,
+   "draworder": "topdown",
+   "objects": [
+    {
+     "id": 1,
+     "name": "centro",
+     "type": "centro",
+     "x": 144,
+     "y": 144,
+     "width": 0,
+     "height": 0,
+     "point": true,
+     "rotation": 0,
+     "visible": true
+    }
+   ]
+  }
+ ]
+}

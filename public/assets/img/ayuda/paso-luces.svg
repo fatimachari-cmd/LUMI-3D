@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <!-- Luciérnaga con destellos (paso 2) -->
+  <circle cx="28" cy="38" r="17" fill="#FFD86B" opacity="0.18"/>
+  <ellipse cx="22" cy="30" rx="8" ry="5" fill="#BFE9FF" opacity="0.55" transform="rotate(-30 22 30)"/>
+  <ellipse cx="34" cy="30" rx="8" ry="5" fill="#BFE9FF" opacity="0.55" transform="rotate(30 34 30)"/>
+  <ellipse cx="28" cy="34" rx="5" ry="7" fill="#2B2F45"/>
+  <circle cx="28" cy="26" r="4" fill="#2B2F45"/>
+  <ellipse cx="28" cy="43" rx="5.5" ry="6" fill="#FFE58A"/>
+  <path d="M50 7 Q50 14 57 14 Q50 14 50 21 Q50 14 43 14 Q50 14 50 7 Z" fill="#FFE58A"/>
+  <path d="M54 32 Q54 36 58 36 Q54 36 54 40 Q54 36 50 36 Q54 36 54 32 Z" fill="#FFE58A" opacity="0.8"/>
+  <path d="M12 12 Q12 16 16 16 Q12 16 12 20 Q12 16 8 16 Q12 16 12 12 Z" fill="#BFE9FF"/>
+</svg>

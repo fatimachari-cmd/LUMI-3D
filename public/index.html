@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>LUMI · Bosque mágico</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/componentes.css">
+    <link rel="stylesheet" href="css/pantallas.css">
+    <link rel="stylesheet" href="css/juego.css">
+    <link rel="stylesheet" href="css/menu-juego.css">
+    <link rel="stylesheet" href="css/resultados.css">
+</head>
+
+<body>
+
+    <header class="barra-superior">
+    <button type="button"
+            id="btnIdioma"
+            class="btn-icono btn-idioma"
+            aria-label="Cambiar a inglés">EN</button>
+
+    <button type="button"
+            id="btnSonido"
+            class="btn-icono"
+            aria-label="Sonido"
+            aria-pressed="true">
+
+        <img src="assets/img/icono-sonido.svg"
+             class="icono-sonido"
+             alt="">
+
+    </button>
+</header>
+
+    <main>
+
+        <section id="pantalla-inicio" class="pantalla pantalla-inicio">
+
+            <h1 class="logo">LUMI</h1>
+
+            <p class="subtitulo">
+                Recoge la luz del bosque mágico
+            </p>
+
+            <form id="formInicio" class="form-inicio">
+
+                <label for="nombreJugador">Tu nombre</label>
+
+                <div class="campo-nombre">
+
+                    <img src="assets/img/icono-usuario.svg"
+                         class="icono-usuario"
+                         alt="">
+
+                    <input type="text"
+                           id="nombreJugador"
+                           name="nombre"
+                           placeholder="Escribe tu nombre"
+                           maxlength="12"
+                           autocomplete="off">
+                </div>
+
+                <p id="errorNombre"
+                   class="mensaje-error"
+                   role="alert"></p>
+
+                <div class="botones-inicio">
+
+                    <button type="submit"
+                            id="btnJugar"
+                            class="btn btn-principal">
+                        <span aria-hidden="true">▶</span>
+                        Jugar
+                    </button>
+
+                    <button type="button"
+                            id="btnComoJugar"
+                            class="btn btn-secundario">
+                        <span aria-hidden="true">♧</span>
+                        Cómo se juega
+                    </button>
+
+                </div>
+
+            </form>
+
+            <ul class="rasgos-inicio" aria-label="Características del juego">
+                <li><span aria-hidden="true">👥</span> 2 a 4 jugadores</li>
+                <li><span aria-hidden="true">⏱️</span> Partidas de 3 minutos</li>
+                <li><span aria-hidden="true">🗺️</span> Mapa nuevo cada partida</li>
+                <li><span aria-hidden="true">📱</span> Ordenador y móvil</li>
+            </ul>
+
+        </section>
+
+        <!-- PANTALLA: Cómo se juega -->
+        <section id="pantalla-ayuda" class="pantalla pantalla-ayuda" hidden>
+
+            <!-- Lucecitas de luciérnagas en el fondo (solo decoración) -->
+            <div class="luces-ambiente" aria-hidden="true">
+                <span></span><span></span><span></span>
+                <span></span><span></span><span></span>
+            </div>
+
+            <!-- Parte superior -->
+            <div class="ayuda-cabecera">
+
+                <p class="logo logo-ayuda" aria-hidden="true">LUMI</p>
+
+                <div class="ayuda-titulo">
+                    <img src="assets/img/ayuda/hoja-dorada.svg" class="hoja" alt="">
+                    <h1 id="tituloAyuda" tabindex="-1">¿Cómo se juega?</h1>
+                    <img src="assets/img/ayuda/hoja-dorada.svg" class="hoja hoja-derecha" alt="">
+                </div>
+
+            </div>
+
+            <!-- Parte central: ilustración + pasos -->
+            <div class="ayuda-contenido">
+
+                <!-- Zona izquierda: la cueva -->
+                <div class="ayuda-ilustracion" aria-hidden="true">
+                    <img src="assets/img/ayuda/ilustracion-cueva.svg" alt="">
+                </div>
+
+                <!-- Zona derecha: los 6 pasos -->
+                <ol class="pasos">
+
+                    <li class="paso">
+                        <span class="paso-numero" aria-hidden="true">1</span>
+                        <div class="paso-tarjeta">
+                            <img src="assets/img/ayuda/paso-mapa.svg" class="paso-icono" alt="">
+                            <div class="paso-texto">
+                                <h2>Muévete por el bosque</h2>
+                                <p>Usa las flechas o WASD. En el móvil, arrastra el dedo por la pantalla.</p>
+                            </div>
+                        </div>
+                    </li>
+
+                    <li class="paso">
+                        <span class="paso-numero" aria-hidden="true">2</span>
+                        <div class="paso-tarjeta">
+                            <img src="assets/img/ayuda/paso-luces.svg" class="paso-icono" alt="">
+                            <div class="paso-texto">
+                                <h2>Recoge luces</h2>
+                                <p>Las luces doradas valen 100 puntos y las especiales, 300.</p>
+                            </div>
+                            <img src="assets/img/ayuda/deco-luz-especial.svg" class="paso-deco" alt="">
+                        </div>
+                    </li>
+
+                    <li class="paso">
+                        <span class="paso-numero" aria-hidden="true">3</span>
+                        <div class="paso-tarjeta">
+                            <img src="assets/img/ayuda/paso-cristal.svg" class="paso-icono" alt="">
+                            <div class="paso-texto">
+                                <h2>Atrapa los cristales</h2>
+                                <p>Sigue la flecha de colores: el dorado da 1000 puntos, el de energía recarga tu destello, el imán atrae las luces y el x2 dobla tus puntos.</p>
+                            </div>
+                        </div>
+                    </li>
+
+                    <li class="paso">
+                        <span class="paso-numero" aria-hidden="true">4</span>
+                        <div class="paso-tarjeta">
+                            <img src="assets/img/ayuda/paso-destello.svg" class="paso-icono" alt="">
+                            <div class="paso-texto">
+                                <h2>Lanza un destello</h2>
+                                <p>Pulsa Espacio (o ⚡ en el móvil) para dejar quietos 1,5 segundos a los rivales que estén cerca. Se recarga en 12 segundos.</p>
+                            </div>
+                        </div>
+                    </li>
+
+                    <li class="paso">
+                        <span class="paso-numero" aria-hidden="true">5</span>
+                        <div class="paso-tarjeta">
+                            <img src="assets/img/ayuda/paso-jugadores.svg" class="paso-icono" alt="">
+                            <div class="paso-texto">
+                                <h2>Juega con amigos o con bots</h2>
+                                <p>Crea una sala para tus amigos o juega contra bots. Antes de empezar eliges si los bots son fáciles, normales o difíciles.</p>
+                            </div>
+                        </div>
+                    </li>
+
+                    <li class="paso">
+                        <span class="paso-numero" aria-hidden="true">6</span>
+                        <div class="paso-tarjeta">
+                            <img src="assets/img/ayuda/paso-trofeo.svg" class="paso-icono" alt="">
+                            <div class="paso-texto">
+                                <h2>Gana la partida</h2>
+                                <p>Después de 3 minutos, gana quien tenga más puntos.</p>
+                            </div>
+                        </div>
+                    </li>
+
+                </ol>
+
+            </div>
+
+            <!-- Parte inferior -->
+            <button type="button" id="btnVolverAyuda" class="btn btn-secundario btn-volver-ayuda">
+                <img src="assets/img/ayuda/flecha-volver.svg" alt="">
+                Volver
+            </button>
+
+        </section>
+
+        <!-- PANTALLA 2: Elegir cómo jugar -->
+        <section id="pantalla-opciones" class="pantalla pantalla-opciones" hidden>
+
+            <h1 tabindex="-1">¿Cómo quieres jugar?</h1>
+
+            <p class="subtitulo">
+                La magia del bosque te espera
+            </p>
+
+            <div class="contenedor-tarjetas">
+
+                <!-- Opción 1: Crear partida (sala privada) -->
+                <div class="tarjeta" id="tarjetaCrear">
+
+                    <div class="icono-tarjeta" aria-hidden="true">
+                        <img src="assets/img/icono-luciernaga.svg" alt="">
+                    </div>
+
+                    <h2>Crear partida</h2>
+
+                    <p>Crea una sala privada y comparte el código con tus amigos.</p>
+
+                    <button type="button" id="btnCrearSala">
+                        Crear sala
+                    </button>
+
+                </div>
+
+                <!-- Opción 3: Jugar ahora (sala pública). Va en el centro y destacada -->
+                <div class="tarjeta tarjeta-destacada" id="tarjetaJugarAhora">
+
+                    <div class="icono-tarjeta" aria-hidden="true">
+                        <img src="assets/img/icono-rayo.svg" alt="">
+                    </div>
+
+                    <h2>Jugar ahora</h2>
+
+                    <p>Entra en una partida pública sin necesidad de código.</p>
+
+                    <button type="button" id="btnJugarAhora">
+                        Jugar ahora
+                    </button>
+
+                </div>
+
+                <!-- Opción 2: Unir partida (con código) -->
+                <div class="tarjeta" id="tarjetaUnirse">
+
+                    <div class="icono-tarjeta" aria-hidden="true">
+                        <img src="assets/img/icono-grupo.svg" alt="">
+                    </div>
+
+                    <h2>Unir partida</h2>
+
+                    <label for="codigoSala">Introduce el código que te han compartido.</label>
+
+                    <input
+                        type="text"
+                        id="codigoSala"
+                        placeholder="Código de la sala"
+                        maxlength="4"
+                        autocomplete="off"
+                    >
+
+                    <p id="errorCodigo" class="mensaje-error" role="alert"></p>
+
+                    <button type="button" id="btnUnirse">
+                        Unirme
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- Nivel de los bots (nivel-bots.js). Se guarda en este navegador -->
+            <fieldset class="nivel-bots">
+                <legend>Nivel de los bots</legend>
+                <label><input type="radio" name="nivelBots" value="facil"> <span>Fácil</span></label>
+                <label><input type="radio" name="nivelBots" value="normal" checked> <span>Normal</span></label>
+                <label><input type="radio" name="nivelBots" value="dificil"> <span>Difícil</span></label>
+            </fieldset>
+
+            <!-- Calidad gráfica (calidad.js). Baja: sin sombras, para ordenadores lentos y móviles -->
+            <fieldset class="nivel-bots">
+                <legend>Calidad gráfica</legend>
+                <label><input type="radio" name="calidad" value="auto" checked> <span>Auto</span></label>
+                <label><input type="radio" name="calidad" value="baja"> <span>Baja</span></label>
+                <label><input type="radio" name="calidad" value="alta"> <span>Alta</span></label>
+            </fieldset>
+
+            <button type="button" id="btnVolver">
+                Volver
+            </button>
+
+        </section>
+
+        <!-- PANTALLA: Buscando partida («Jugar ahora») -->
+        <section id="pantalla-buscando" class="pantalla pantalla-buscando" hidden>
+
+            <div class="buscando-luz" aria-hidden="true">
+                <img src="assets/img/icono-luciernaga.svg" alt="">
+            </div>
+
+            <h1 id="tituloBuscando" tabindex="-1">Buscando partida...</h1>
+
+            <p id="textoBuscando" class="subtitulo" role="status">
+                Buscando una sala pública con sitio libre.
+            </p>
+
+            <p class="texto-ayuda">
+                Si no llega nadie en unos segundos, jugarás contra bots.
+            </p>
+
+            <div class="botones-lobby">
+                <button type="button" id="btnCancelarBusqueda" class="btn btn-secundario">
+                    Cancelar
+                </button>
+
+                <button type="button" id="btnJugarConBots" class="btn btn-principal">
+                    Jugar ya con bots
+                </button>
+            </div>
+
+        </section>
+
+        <!-- PANTALLA 3: Lobby o sala de espera -->
+        <section id="pantalla-lobby" class="pantalla pantalla-lobby" hidden>
+
+            <!-- Parte superior -->
+            <div class="lobby-cabecera">
+
+                <p class="logo logo-lobby" aria-hidden="true">LUMI</p>
+
+                <h1 id="tituloLobby" tabindex="-1">Sala de espera</h1>
+
+                <p id="subtituloLobby" class="subtitulo">
+                    Invita a tus amigos a jugar contigo
+                </p>
+
+            </div>
+
+            <!-- Parte central: dos paneles -->
+            <div class="lobby-paneles">
+
+                <!-- Panel izquierdo: código de la sala -->
+                <div id="panelCodigo" class="panel-lobby panel-codigo">
+
+                    <h2>Código de la sala</h2>
+
+                    <strong id="codigoGenerado" class="codigo-sala-valor">----</strong>
+
+                    <button type="button"
+                            id="btnCopiarCodigo"
+                            class="btn btn-secundario">
+                        Copiar código
+                    </button>
+
+                    <p id="mensajeCopiado" class="mensaje-info" role="status"></p>
+
+                    <p class="texto-ayuda">
+                        Compártelo con tus amigos para que puedan unirse a la sala.
+                    </p>
+
+                </div>
+
+                <!-- Panel alternativo: solo se ve en las partidas públicas -->
+                <div id="panelPublico" class="panel-lobby panel-codigo" hidden>
+
+                    <div class="icono-tarjeta" aria-hidden="true">
+                        <img src="assets/img/icono-rayo.svg" alt="">
+                    </div>
+
+                    <h2>Partida pública</h2>
+
+                    <p class="texto-ayuda">
+                        No necesitas código. Los jugadores que pulsen
+                        «Jugar ahora» entrarán en esta sala automáticamente.
+                    </p>
+
+                </div>
+
+                <!-- Panel derecho: jugadores -->
+                <div class="panel-lobby panel-jugadores">
+
+                    <h2 id="tituloJugadores">Jugadores (1/4)</h2>
+
+                    <ul id="listaJugadores" class="lista-jugadores">
+                        <!-- Se rellena desde lobby.js -->
+                    </ul>
+
+                </div>
+
+            </div>
+
+            <!-- Parte inferior -->
+            <div class="lobby-pie">
+
+                <p id="mensajeLobby" class="mensaje-info" role="status"></p>
+
+                <div class="botones-lobby">
+
+                    <button type="button"
+                            id="btnVolverLobby"
+                            class="btn btn-secundario">
+                        Volver
+                    </button>
+
+                    <button type="button"
+                            id="btnIniciarPartida"
+                            class="btn btn-principal"
+                            disabled>
+                        Iniciar partida
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- PANTALLA 4: Juego (mapa + interfaz) -->
+        <section id="pantalla-juego" class="pantalla-juego" hidden>
+
+            <div class="juego-marco">
+
+                <!-- El mapa se dibuja con JavaScript (juego.js) -->
+                <canvas id="mapaJuego" width="1600" height="900" aria-label="Mapa del bosque"></canvas>
+
+                <!-- Parte superior: salir, tiempo y tus puntos -->
+                <div class="hud-superior">
+
+                    <button type="button" id="btnSalirJuego" class="hud-boton" aria-label="Abandonar partida">
+                        <img src="assets/img/juego/icono-salir.svg" alt="">
+                    </button>
+
+                    <div class="hud-tiempo" role="timer" aria-label="Tiempo restante">
+                        <img src="assets/img/juego/icono-reloj.svg" alt="">
+                        <span id="tiempoJuego">3:00</span>
+                    </div>
+
+                    <p class="hud-puntos">
+                        Tus puntos <strong id="misPuntos">0</strong>
+                    </p>
+
+                </div>
+
+                <!-- Marcador de todos los jugadores -->
+                <ol id="marcadorJuego" class="marcador" aria-label="Puntuaciones">
+                    <!-- Se rellena desde juego.js -->
+                </ol>
+
+                <!-- Zoom de la cámara (también con la rueda del ratón y las teclas + y -) -->
+                <div class="hud-zoom" role="group" aria-label="Zoom de la cámara">
+                    <button type="button" id="btnAlejar" class="hud-zoom-boton" aria-label="Alejar">-</button>
+                    <span id="textoZoom" class="hud-zoom-nivel" aria-live="polite">1x</span>
+                    <button type="button" id="btnAcercar" class="hud-zoom-boton" aria-label="Acercar">+</button>
+                </div>
+
+                <!-- Cristales especiales: aviso al aparecer y efectos activos (juego.js) -->
+                <p id="avisoCristal" class="aviso-cristal" role="status" aria-live="polite" hidden></p>
+                <div id="efectosActivos" class="efectos-activos" aria-label="Efectos activos"></div>
+
+                <!-- Destello (Espacio): bloquea a los rivales cercanos. La barra es su carga (juego.js) -->
+                <div id="hudEnergia" class="hud-energia" role="meter" aria-label="Carga del destello" aria-valuemin="0" aria-valuemax="100" aria-valuenow="100">
+                    <span id="textoDestello" class="hud-energia-texto">Destello</span>
+                    <span class="hud-energia-barra"><span id="barraEnergia" class="hud-energia-relleno"></span></span>
+                </div>
+
+                <!-- Música: activar / quitar y volumen (musica.js) -->
+                <div class="hud-musica" role="group" aria-label="Música">
+                    <button type="button" id="btnMusica" class="hud-zoom-boton hud-musica-boton" aria-pressed="true" aria-label="Quitar la música">🔊</button>
+                    <input type="range" id="volumenMusica" class="hud-musica-volumen" min="0" max="100" value="60" aria-label="Volumen de la música">
+                </div>
+
+                <!-- Aviso al pulsar salir -->
+                <div id="avisoSalir" class="aviso-salir" role="dialog" aria-modal="true" aria-labelledby="tituloAvisoSalir" hidden>
+                    <h2 id="tituloAvisoSalir">¿Abandonar la partida?</h2>
+                    <p>La partida seguirá sin ti y perderás tus puntos.</p>
+                    <div class="aviso-botones">
+                        <button type="button" id="btnSeguirJugando" class="btn btn-secundario">Seguir jugando</button>
+                        <button type="button" id="btnAbandonar" class="btn btn-principal">Abandonar</button>
+                    </div>
+                </div>
+
+                <!-- Final de la partida: ganador y puntuaciones (lo rellena juego.js) -->
+                <div id="finPartida" class="fin-partida" role="dialog" aria-modal="true" aria-labelledby="tituloFinPartida" hidden>
+                    <div class="cartel-resultados">
+                        <svg class="laurel-titulo" viewBox="0 0 60 40" aria-hidden="true"><path d="M56 36 C40 34 22 26 10 10" stroke="#F2C14E" stroke-width="2.5" fill="none" stroke-linecap="round"/><path d="M10 10 C4 4 4 -2 8 -4 C14 2 14 8 10 10Z M22 22 C14 22 8 16 6 10 C14 10 20 16 22 22Z M24 22 C22 14 26 8 32 6 C34 14 30 20 24 22Z M38 30 C30 32 22 28 20 24 C28 22 34 24 38 30Z M40 30 C40 22 44 18 50 16 C50 24 46 28 40 30Z" fill="#F2C14E"/></svg>
+                        <h2 id="tituloFinPartida">¡Fin de la partida!</h2>
+                        <svg class="laurel-titulo laurel-derecho" viewBox="0 0 60 40" aria-hidden="true"><path d="M56 36 C40 34 22 26 10 10" stroke="#F2C14E" stroke-width="2.5" fill="none" stroke-linecap="round"/><path d="M10 10 C4 4 4 -2 8 -4 C14 2 14 8 10 10Z M22 22 C14 22 8 16 6 10 C14 10 20 16 22 22Z M24 22 C22 14 26 8 32 6 C34 14 30 20 24 22Z M38 30 C30 32 22 28 20 24 C28 22 34 24 38 30Z M40 30 C40 22 44 18 50 16 C50 24 46 28 40 30Z" fill="#F2C14E"/></svg>
+                    </div>
+                    <p id="textoFinPartida"></p>
+                    <div id="podioFinal" class="podio" aria-hidden="true"></div>
+                    <details class="detalle-final">
+                        <summary>Ver estadísticas</summary>
+                        <div id="totalesFinPartida" class="fin-totales" aria-label="Resumen de la partida"></div>
+                        <ol id="rankingFinal" class="ranking-final" aria-label="Puntuaciones finales"></ol>
+                    </details>
+                    <div class="botones-final">
+                        <button type="button" id="btnVolverInicio" class="btn btn-secundario"><span aria-hidden="true">🏠</span> Volver al inicio</button>
+                        <button type="button" id="btnVolverSala" class="btn btn-principal"><span aria-hidden="true">↻</span> Jugar de nuevo</button>
+                    </div>
+                </div>
+
+            </div>
+
+            <p class="aviso-girar">Gira el móvil para jugar en horizontal.</p>
+
+        </section>
+
+    </main>
+
+    <footer class="pie">
+        <p>Un pequeño mundo mágico de luciérnagas</p>
+    </footer>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="js/idioma.js"></script>
+    <script src="js/conexion.js"></script>
+    <script src="js/navegacion.js"></script>
+    <script src="js/nivel-bots.js"></script>
+    <script src="js/calidad.js"></script>
+    <script src="js/ayuda.js"></script>
+    <script src="js/lobby.js"></script>
+    <script src="js/opciones.js"></script>
+    <script src="js/partidaRapida.js"></script>
+    <script src="js/compositor.js"></script>
+    <script src="js/musica.js"></script>
+    <script src="js/sonidos.js"></script>
+    <script src="js/juego.js"></script>
+    <script src="js/mapa-generado.js"></script>
+    <script type="importmap">{ "imports": { "three": "/three/three.module.js", "three/addons/": "/three-addons/" } }</script>
+    <script type="module" src="js/mundo3d.js"></script>
+    <script src="js/controles-tactiles.js"></script>
+    <script src="js/menu-animado.js"></script>
+    <script src="js/efectos-chulos.js"></script>
+    <script src="js/tutorial.js"></script>
+
+</body>
+</html>

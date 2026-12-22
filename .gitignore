@@ -1,0 +1,5 @@
+node_modules/
+.env
+
+# Documentos de clase (memoria, guiones del oral, presentación): se quedan en el ordenador
+docs/

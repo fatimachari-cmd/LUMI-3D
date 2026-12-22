@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="80" height="61" viewBox="0 0 80 61">
+  <!-- Icono de grupo para la tarjeta «Unirse a una partida» (LUMI).
+       Reutiliza la silueta de icono-usuario.svg (SVG Repo) tres veces. -->
+
+  <defs>
+    <g id="persona">
+      <ellipse cx="30.336" cy="12.097" rx="11.997" ry="12.097"/>
+      <path d="M35.64,30.079H25.031c-7.021,0-12.714,5.739-12.714,12.821v17.771h36.037V42.9
+        C48.354,35.818,42.661,30.079,35.64,30.079z"/>
+    </g>
+  </defs>
+
+  <!-- Dos personas detrás, más pequeñas y suaves -->
+  <use xlink:href="#persona" href="#persona" transform="translate(-2 14) scale(0.75)" fill="#FFC94D" opacity="0.55"/>
+  <use xlink:href="#persona" href="#persona" transform="translate(37 14) scale(0.75)" fill="#FFC94D" opacity="0.55"/>
+
+  <!-- Persona delante, con un contorno del color de la tarjeta para separarla -->
+  <use xlink:href="#persona" href="#persona" transform="translate(10 0)" fill="#FFE58A"
+       stroke="#0F1630" stroke-width="3" paint-order="stroke"/>
+</svg>

@@ -1,0 +1,22 @@
+{
+  "name": "lumi-3d",
+  "version": "1.0.0",
+  "description": "LUMI 3D: juego multijugador en el navegador (Node, Express, Socket.IO y Three.js)",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.3.0",
+    "socket.io": "^4.8.4",
+    "three": "^0.188.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

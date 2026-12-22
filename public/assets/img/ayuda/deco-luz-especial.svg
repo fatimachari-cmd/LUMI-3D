@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <!-- Luz especial (3 puntos) -->
+  <circle cx="24" cy="24" r="18" fill="#BFE9FF" opacity="0.15"/>
+  <circle cx="24" cy="24" r="9" fill="#BFE9FF" opacity="0.35"/>
+  <circle cx="24" cy="24" r="4.5" fill="#F5FBFF"/>
+  <path d="M24 10 Q24 24 38 24 Q24 24 24 38 Q24 24 10 24 Q24 24 24 10 Z" fill="#BFE9FF" opacity="0.6"/>
+</svg>

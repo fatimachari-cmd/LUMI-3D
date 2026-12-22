@@ -1,0 +1,320 @@
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 48px;
+    padding: 14px 32px;
+    border-radius: var(--radio-boton);
+    font-family: var(--fuente-texto);
+    font-size: 1.05rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.2s ease,
+                border-color 0.2s ease,
+                transform 0.2s ease;
+}
+
+.btn-principal {
+    background-color: var(--color-boton);
+    color: var(--color-noche);
+    border: 2px solid var(--color-boton);
+}
+
+.btn-principal:hover {
+    background-color: var(--color-boton-oscuro);
+    border-color: var(--color-boton-oscuro);
+    transform: translateY(-3px);
+}
+
+.btn-secundario {
+    background-color: transparent;
+    color: var(--color-texto);
+    border: 2px solid var(--color-borde-suave);
+}
+
+.btn-secundario:hover {
+    background-color: rgba(245, 240, 225, 0.12);
+    transform: translateY(-3px);
+}
+
+.btn:active {
+    transform: translateY(0) scale(0.97);
+}
+
+.btn:focus-visible {
+    outline: 3px solid var(--color-luz-especial);
+    outline-offset: 4px;
+}
+
+.btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .btn {
+        transition: none;
+    }
+
+    .btn:hover,
+    .btn:active {
+        transform: none;
+    }
+}
+/* =========================================
+   TARJETAS (pantalla 2: crear o unirse)
+   ========================================= */
+
+.contenedor-tarjetas {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+    gap: 24px;
+    width: 100%;
+    max-width: 1060px;
+    margin: 10px auto 30px;
+}
+
+.tarjeta {
+    position: relative;
+    flex: 1 1 280px;
+    max-width: 330px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+    padding: 30px 24px 26px;
+
+    background-color: rgba(15, 22, 48, 0.72);
+    border: 1px solid rgba(255, 201, 77, 0.28);
+    border-radius: 20px;
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+
+    text-align: center;
+    transition: border-color 0.3s ease,
+                box-shadow 0.3s ease,
+                transform 0.3s ease;
+}
+
+/* Icono de cada tarjeta (luciérnaga / grupo) dentro de un círculo suave */
+.icono-tarjeta {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 64px;
+    height: 64px;
+    margin-bottom: 4px;
+    border-radius: 50%;
+    background-color: rgba(255, 201, 77, 0.08);
+    border: 1px solid rgba(255, 201, 77, 0.3);
+}
+
+.icono-tarjeta img {
+    width: 36px;
+    height: 36px;
+    object-fit: contain;
+}
+
+/* La tarjeta se ilumina al pasar el ratón o al usarla con teclado */
+.tarjeta:hover,
+.tarjeta:focus-within {
+    border-color: rgba(255, 201, 77, 0.55);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35),
+                0 0 24px rgba(255, 201, 77, 0.15);
+    transform: translateY(-4px);
+}
+
+/* Tarjeta destacada: «Jugar ahora» */
+.tarjeta-destacada {
+    background-color: rgba(22, 30, 62, 0.8);
+    border-color: rgba(255, 201, 77, 0.6);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35),
+                0 0 28px rgba(255, 201, 77, 0.12);
+}
+
+/* Pequeña etiqueta «Más rápido» sobre el borde superior */
+.etiqueta-destacada {
+    position: absolute;
+    top: -12px;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 4px 14px;
+    border-radius: var(--radio-boton);
+    background-color: var(--color-boton);
+    color: var(--color-noche);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    white-space: nowrap;
+}
+
+.tarjeta h2 {
+    margin: 0;
+    font-size: 1.35rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+    color: var(--color-boton-claro);
+}
+
+.tarjeta p,
+.tarjeta label {
+    margin: 0;
+    color: var(--color-texto-suave);
+    line-height: 1.5;
+}
+
+/* El error mantiene su color rojo dentro de la tarjeta */
+.tarjeta .mensaje-error {
+    margin-top: -6px;
+    color: var(--color-error);
+    font-size: 0.9rem;
+    min-height: 20px;
+}
+
+/* Campo del código */
+#codigoSala {
+    width: 100%;
+    max-width: 240px;
+    padding: 12px 18px;
+    border: 2px solid var(--color-borde-panel);
+    border-radius: var(--radio-boton);
+    background-color: var(--color-campo);
+    color: var(--color-texto);
+    font-family: var(--fuente-texto);
+    font-size: 1.05rem;
+    font-weight: 700;
+    letter-spacing: 4px;
+    text-align: center;
+    text-transform: uppercase;
+    transition: border-color 0.2s ease;
+}
+
+#codigoSala::placeholder {
+    color: var(--color-texto-suave);
+    font-weight: 400;
+    letter-spacing: normal;
+    text-transform: none;
+}
+
+#codigoSala:focus {
+    border-color: var(--color-boton);
+    outline: 3px solid var(--color-luz-especial);
+    outline-offset: 3px;
+}
+
+/* Botones dorados de las tarjetas (mismo estilo que «Jugar») */
+.tarjeta button {
+    margin-top: auto;
+    width: 100%;
+    max-width: 240px;
+    min-height: 48px;
+    padding: 12px 28px;
+    border: 2px solid var(--color-boton);
+    border-radius: var(--radio-boton);
+    background-color: var(--color-boton);
+    color: var(--color-noche);
+    font-family: var(--fuente-texto);
+    font-size: 1.05rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.2s ease,
+                border-color 0.2s ease,
+                box-shadow 0.2s ease,
+                transform 0.2s ease;
+}
+
+.tarjeta button:hover {
+    background-color: var(--color-boton-oscuro);
+    border-color: var(--color-boton-oscuro);
+    box-shadow: 0 0 18px rgba(255, 201, 77, 0.4);
+    transform: translateY(-2px);
+}
+
+.tarjeta button:active {
+    transform: translateY(0) scale(0.97);
+}
+
+.tarjeta button:focus-visible {
+    outline: 3px solid var(--color-luz-especial);
+    outline-offset: 4px;
+}
+
+/* Botón Volver: estilo secundario, como «Cómo se juega» */
+#btnVolver {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 48px;
+    padding: 12px 28px;
+    border: 2px solid var(--color-borde-suave);
+    border-radius: var(--radio-boton);
+    background-color: rgba(11, 16, 38, 0.4);
+    color: var(--color-texto);
+    font-family: var(--fuente-texto);
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+#btnVolver:hover {
+    background-color: rgba(245, 240, 225, 0.12);
+    border-color: var(--color-texto);
+}
+
+#btnVolver:focus-visible {
+    outline: 3px solid var(--color-luz-especial);
+    outline-offset: 4px;
+}
+
+/* Móviles: tarjetas una debajo de otra y «Jugar ahora» la primera */
+@media (max-width: 700px) {
+    .contenedor-tarjetas {
+        flex-direction: column;
+        align-items: center;
+        gap: 28px;
+        margin-top: 0;
+    }
+
+    .tarjeta {
+        flex: none;
+        width: 100%;
+        max-width: 420px;
+        padding: 26px 22px 24px;
+    }
+
+    .tarjeta-destacada {
+        order: -1;
+    }
+
+    .icono-tarjeta {
+        width: 56px;
+        height: 56px;
+    }
+
+    .icono-tarjeta img {
+        width: 32px;
+        height: 32px;
+    }
+}
+
+/* Accesibilidad: sin movimiento si el usuario lo prefiere */
+@media (prefers-reduced-motion: reduce) {
+    .tarjeta,
+    .tarjeta button,
+    #btnVolver {
+        transition: none;
+    }
+
+    .tarjeta:hover,
+    .tarjeta:focus-within,
+    .tarjeta button:hover,
+    .tarjeta button:active {
+        transform: none;
+    }
+}

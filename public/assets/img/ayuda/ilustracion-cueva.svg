@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="420" viewBox="0 0 400 420">
+  <!-- Entrada a una cueva en el bosque, con una luciérnaga (LUMI) -->
+  <defs>
+    <radialGradient id="brilloCueva" cx="50%" cy="60%" r="50%">
+      <stop offset="0%" stop-color="#FFD86B" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#FFD86B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFE58A" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#FFE58A" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="roca" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2C3450"/>
+      <stop offset="100%" stop-color="#151A2E"/>
+    </linearGradient>
+    <linearGradient id="suelo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1F3B2A"/>
+      <stop offset="100%" stop-color="#12261E" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Suelo -->
+  <ellipse cx="200" cy="372" rx="195" ry="52" fill="url(#suelo)"/>
+
+  <!-- Montículo de roca -->
+  <path d="M40 365 C38 255 92 150 200 140 C308 150 362 255 360 365 Z" fill="url(#roca)"/>
+
+  <!-- Grietas y piedras de la roca -->
+  <g fill="none" stroke="#3A4566" stroke-width="2" stroke-linecap="round" opacity="0.6">
+    <path d="M95 250 C110 240 120 245 132 232"/>
+    <path d="M285 210 C300 222 305 238 322 246"/>
+    <path d="M70 320 C82 312 92 316 104 306"/>
+    <path d="M300 300 C312 296 322 304 336 298"/>
+  </g>
+  <ellipse cx="150" cy="190" rx="16" ry="9" fill="#3A4566" opacity="0.5"/>
+  <ellipse cx="262" cy="180" rx="12" ry="7" fill="#3A4566" opacity="0.5"/>
+
+  <!-- Musgo por encima -->
+  <path d="M110 172 C140 146 170 138 200 138 C232 138 262 146 292 172 C270 160 240 154 200 156 C164 156 134 162 110 172 Z" fill="#2F5A3A"/>
+
+  <!-- Entrada de la cueva -->
+  <path d="M128 365 C128 282 160 234 200 234 C240 234 272 282 272 365 Z" fill="#0B1026"/>
+  <ellipse cx="200" cy="320" rx="62" ry="52" fill="url(#brilloCueva)"/>
+
+  <!-- Raíces y lianas colgando del arco -->
+  <g fill="none" stroke="#2F5A3A" stroke-width="3" stroke-linecap="round">
+    <path d="M170 244 C168 262 172 274 168 290"/>
+    <path d="M214 238 C216 254 212 262 215 276"/>
+    <path d="M238 252 C240 266 236 274 239 284"/>
+  </g>
+  <g fill="#3E7A4D">
+    <ellipse cx="168" cy="290" rx="4" ry="6"/>
+    <ellipse cx="215" cy="276" rx="4" ry="6"/>
+  </g>
+
+  <!-- Luz que sale de la cueva sobre el suelo -->
+  <ellipse cx="200" cy="372" rx="85" ry="14" fill="#FFD86B" opacity="0.12"/>
+
+  <!-- Piedras del suelo -->
+  <g>
+    <path d="M78 372 C78 356 92 348 106 350 C120 350 128 362 126 372 Z" fill="#2A3150"/>
+    <path d="M286 374 C286 362 296 356 306 357 C318 357 324 366 323 374 Z" fill="#2A3150"/>
+    <path d="M330 378 C330 370 336 366 342 366 C350 366 354 372 353 378 Z" fill="#3B4468"/>
+    <path d="M92 356 C98 352 104 352 108 354" stroke="#3A4566" stroke-width="2" fill="none" stroke-linecap="round"/>
+  </g>
+
+  <!-- Helechos -->
+  <g fill="#2F5A3A">
+    <path d="M40 380 C44 350 60 330 78 322 C66 340 58 360 56 380 Z"/>
+    <path d="M58 380 C66 356 84 342 100 340 C86 352 76 366 72 380 Z"/>
+    <path d="M360 382 C356 352 340 332 322 324 C334 342 342 362 344 382 Z"/>
+    <path d="M342 382 C334 358 318 346 302 344 C314 356 324 368 328 382 Z"/>
+  </g>
+
+  <!-- Hierba -->
+  <g fill="none" stroke="#3E7A4D" stroke-width="2.5" stroke-linecap="round">
+    <path d="M132 380 C130 368 132 360 128 352"/>
+    <path d="M140 380 C142 370 140 362 144 354"/>
+    <path d="M262 380 C260 370 262 362 258 356"/>
+    <path d="M270 380 C272 368 270 360 275 352"/>
+    <path d="M150 382 C150 374 148 370 150 364"/>
+  </g>
+
+  <!-- Setas -->
+  <g>
+    <rect x="113" y="364" width="4" height="12" rx="2" fill="#E8DCC0"/>
+    <path d="M106 366 C106 356 124 356 124 366 Z" fill="#D9A441"/>
+    <rect x="297" y="366" width="3" height="9" rx="1.5" fill="#E8DCC0"/>
+    <path d="M292 368 C292 361 305 361 305 368 Z" fill="#D9A441"/>
+  </g>
+
+  <!-- Luciérnaga junto a la entrada -->
+  <g transform="translate(292 246)">
+    <circle r="30" fill="url(#halo)"/>
+    <ellipse cx="-6" cy="-6" rx="8" ry="4.5" fill="#BFE9FF" opacity="0.6" transform="rotate(-30 -6 -6)"/>
+    <ellipse cx="6" cy="-6" rx="8" ry="4.5" fill="#BFE9FF" opacity="0.6" transform="rotate(30 6 -6)"/>
+    <ellipse cy="-3" rx="4" ry="6" fill="#2B2F45"/>
+    <circle cy="-10" r="3.2" fill="#2B2F45"/>
+    <ellipse cy="5" rx="4.5" ry="5" fill="#FFE58A"/>
+  </g>
+
+  <!-- Otras lucecitas lejanas -->
+  <g fill="#FFD86B">
+    <circle cx="60" cy="210" r="2" opacity="0.7"/>
+    <circle cx="345" cy="190" r="2.5" opacity="0.6"/>
+    <circle cx="120" cy="120" r="1.8" opacity="0.5"/>
+    <circle cx="240" cy="300" r="1.6" opacity="0.8"/>
+  </g>
+</svg>

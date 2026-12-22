@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <!-- Destello: rayo con onda alrededor (paso 4) -->
+  <circle cx="32" cy="32" r="26" fill="none" stroke="#BFE9FF" stroke-width="2" opacity="0.45"/>
+  <circle cx="32" cy="32" r="19" fill="none" stroke="#BFE9FF" stroke-width="2.5" opacity="0.75"/>
+  <circle cx="32" cy="32" r="13" fill="#FFD86B" opacity="0.22"/>
+  <path d="M35 14 L22 35 L31 35 L28 50 L42 28 L33 28 Z" fill="#FFE58A" stroke="#E0A93B" stroke-width="1.5" stroke-linejoin="round"/>
+</svg>
