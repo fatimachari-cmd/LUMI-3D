@@ -3,3 +3,7 @@ node_modules/
 
 # Documentos de clase (memoria, guiones del oral, presentación): se quedan en el ordenador
 docs/
+
+# Paquete para CrazyGames (npm run crazygames)
+dist-crazygames/
+LUMI-3D-crazygames.zip

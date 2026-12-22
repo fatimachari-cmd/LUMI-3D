@@ -1090,6 +1090,7 @@ function mostrarJuego() {
 function cerrarJuego() {
     soltarTeclas();
     Musica.detener();
+    Crazy.partidaSale();
     partidaEnMarcha = false;
     juegoActivo = false;
     pantallaJuego.hidden = true;
@@ -1115,6 +1116,7 @@ socket.on("partidaIniciada", function(datos) {
     destellos = [];
 
     mostrarJuego();
+    Crazy.partidaEmpieza();
     Musica.iniciar();
     Sonidos.tocar("inicio");
     ultimoTic = null;
@@ -1262,8 +1264,12 @@ socket.on("partidaTerminada", function(datos) {
     tiempoRestante = datos.motivo === "tiempo" ? 0 : tiempoRestante;
     actualizarHud();
     Musica.terminar();
-    Sonidos.tocar(datos.ganadores.indexOf(socket.id) !== -1 ? "victoria" : "derrota");
-    mostrarResultado(datos);
+    const heGanado = datos.ganadores.indexOf(socket.id) !== -1;
+    Sonidos.tocar(heGanado ? "victoria" : "derrota");
+    // En CrazyGames puede salir un anuncio antes del podio (nunca durante la partida)
+    Crazy.partidaTermina(heGanado, function() {
+        if (juegoActivo) mostrarResultado(datos);
+    });
 });
 
 // ----- Estadísticas del panel final -----

@@ -37,6 +37,10 @@ const Musica = (function() {
     if (!(volumen >= 0 && volumen <= 1) || localStorage.getItem("lumi-volumen-musica") === null) volumen = 0.6;
     let activa = localStorage.getItem("lumi-musica-activa") !== "no";
 
+    // Silencios que no dependen del jugador: anuncio de CrazyGames o su ajuste "muteAudio"
+    const silencios = new Set();
+    function silenciado() { return silencios.size > 0; }
+
     let sonando = false;
     let finalActivo = false;
     let fundido = 1;          // 0 -> 1 al empezar, 1 -> 0 al terminar
@@ -45,8 +49,9 @@ const Musica = (function() {
     // Volumen real = elegido x parte de la partida x fundido
     function aplicarVolumen() {
         const parte = finalActivo ? 1 : VOLUMEN_NORMAL;
-        pista.volume = activa ? Math.min(1, volumen * parte * fundido) : 0;
-        if (typeof Latido !== "undefined") Latido.volumen(activa ? Math.min(1.6, volumen * 1.6 * fundido) : 0);
+        const suena = activa && !silenciado();
+        pista.volume = suena ? Math.min(1, volumen * parte * fundido) : 0;
+        if (typeof Latido !== "undefined") Latido.volumen(suena ? Math.min(1.6, volumen * 1.6 * fundido) : 0);
     }
 
     // Fundido de "desde" a "hasta" en "ms"; al acabar llama a "alTerminar"
@@ -68,7 +73,7 @@ const Musica = (function() {
 
     // ----- Música de los menús -----
     function aplicarVolumenMenu() {
-        menu.volume = activa ? Math.min(1, volumen * VOLUMEN_MENU * fundidoMenu) : 0;
+        menu.volume = activa && !silenciado() ? Math.min(1, volumen * VOLUMEN_MENU * fundidoMenu) : 0;
     }
     function fundirMenu(hasta, ms, alTerminar) {
         clearInterval(temporizadorMenu);
@@ -238,7 +243,14 @@ const Musica = (function() {
         terminar: function() { parar(2500); },   // fin de la partida
         detener: function() { parar(600); },     // salir de la partida
         // Para los efectos de sonido (sonidos.js): mismo botón y mismo volumen
-        estaActiva: function() { return activa; },
+        estaActiva: function() { return activa && !silenciado(); },
+        // CrazyGames (crazygames.js): silencia todo durante un anuncio o si su ajuste lo pide
+        silenciar: function(motivo, si) {
+            if (si) silencios.add(motivo); else silencios.delete(motivo);
+            if (si && typeof Sonidos !== "undefined") Sonidos.callarTodo();
+            aplicarVolumen();
+            aplicarVolumenMenu();
+        },
         volumenElegido: function() { return volumen; }
     };
 })();

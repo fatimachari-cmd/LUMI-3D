@@ -10,7 +10,19 @@ const bots = require("./bots");
 
 const app = express();
 const servidor = http.createServer(app);
-const io = new Server(servidor);
+// CORS: además de su propia página, el juego subido a CrazyGames (sus dominios)
+// se conecta a este servidor.
+const io = new Server(servidor, {
+    cors: {
+        origin: function(origen, responder) {
+            const permitido = !origen ||
+                origen === "https://lumi-3d.onrender.com" ||
+                /^https:\/\/([a-z0-9-]+\.)*crazygames\.com$/.test(origen) ||
+                /^http:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/.test(origen);
+            responder(null, permitido);
+        }
+    }
+});
 
 const PUERTO = Number(process.env.PORT) || 3000;
 const MAX_JUGADORES = 4;

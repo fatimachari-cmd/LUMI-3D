@@ -207,7 +207,7 @@ function preparar() {
     renderer.toneMapping = THREE.ACESFilmicToneMapping;
     renderer.toneMappingExposure = 1.2;
     renderer.shadowMap.enabled = true;
-    renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+    renderer.shadowMap.type = THREE.PCFShadowMap;
 
     escena = new THREE.Scene();
     escena.background = new THREE.Color(COLOR_FONDO);
@@ -1468,7 +1468,7 @@ function mostrarPodio(primeros, contenedor) {
     r.toneMapping = THREE.ACESFilmicToneMapping;
     r.toneMappingExposure = 1.2;
     r.shadowMap.enabled = true;
-    r.shadowMap.type = THREE.PCFSoftShadowMap;
+    r.shadowMap.type = THREE.PCFShadowMap;
 
     const e = new THREE.Scene();
     const cam = new THREE.PerspectiveCamera(32, 2.6, 0.1, 50);
